@@ -1,0 +1,11 @@
+0 	Joran Pancing
+1 Reel Pancing
+2 	Senar Pancing
+3 Kail Pancing
+4 	Pelampung
+5 	Umpan Buatan
+6 	Umpan Alami
+7 	Kotak Pancing
+8 	Timah Pemberat
+9 	Jaring Ikan
+10 	Unknown
